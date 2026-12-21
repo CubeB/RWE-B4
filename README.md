@@ -1,5 +1,11 @@
 # RWE: B4
 
+> [!IMPORTANT]
+> **RWE: B4 is no longer being worked on.** It has been superseded by
+> **[BTM](https://github.com/ozgb/btm)**, where development continues.
+> Please head there for the latest version, to report bugs, and to
+> contribute. This repository remains available for reference only.
+
 **Total Annihilation, running on an open-source engine.**
 
 RWE: B4 is a fork of [Robot War Engine](https://github.com/MHeasell/rwe)
